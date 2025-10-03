@@ -1,0 +1,11 @@
+{
+  "name": "proyecto1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "ejercicio1": "node 03-javascript-excercises/01-exercise,js"
+  },
+  "keywords": [],
+  "author": ""
+}
